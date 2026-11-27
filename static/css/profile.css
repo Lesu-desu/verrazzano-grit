@@ -1,0 +1,234 @@
+/* ============================================================
+   PROFILE SECTIONS
+   Components added from the Nov 2026 company profile:
+   stats band, vision/mission/values, company facts, HSE record,
+   why-us, key contracts, case studies, capacity, offices.
+   Uses the tokens from style.css.
+   ============================================================ */
+
+/* ---------- shared heading block ---------- */
+.vg-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: clamp(24px, 5vw, 80px);
+  align-items: end;
+  margin-bottom: clamp(36px, 5vw, 64px);
+}
+.vg-head h2 {
+  margin: 14px 0 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(34px, 4.6vw, 62px);
+  font-weight: 400;
+  letter-spacing: -.03em;
+  line-height: 1.05;
+}
+.vg-head h2 em { color: var(--accent); font-style: italic; font-weight: 400; }
+.vg-head > p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.85; max-width: 520px; }
+
+/* ---------- stats band ---------- */
+.vg-stats { background: var(--ink); color: var(--bg); }
+.vg-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.vg-stat {
+  padding: clamp(28px, 4vw, 46px) clamp(18px, 2.4vw, 34px);
+  border-left: 1px solid rgba(242, 237, 227, .14);
+}
+.vg-stat:first-child { border-left: 0; }
+.vg-stat b {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--accent-2);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 400;
+  letter-spacing: -.02em;
+}
+.vg-stat span { display: block; color: rgba(242, 237, 227, .68); font-size: 12px; line-height: 1.7; }
+
+/* ---------- vision, mission, values ---------- */
+.vg-vm { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2vw, 28px); margin-bottom: clamp(16px, 2vw, 28px); }
+.vg-vm article {
+  padding: clamp(26px, 3vw, 40px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--accent);
+}
+.vg-vm h3 { margin: 0 0 14px; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; }
+.vg-vm p { margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(19px, 1.9vw, 25px); line-height: 1.45; letter-spacing: -.01em; }
+
+.vg-values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.vg-value { padding: clamp(24px, 2.6vw, 36px); background: var(--bg); }
+.vg-value span { display: block; margin-bottom: 18px; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .18em; }
+.vg-value h3 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; font-size: 24px; font-weight: 400; letter-spacing: -.02em; }
+.vg-value p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+
+/* ---------- company information ---------- */
+.vg-facts-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); }
+.vg-facts-table { width: 100%; margin: 0; border-top: 1px solid var(--line-strong); }
+.vg-facts-table div { display: grid; grid-template-columns: 38% 1fr; gap: 18px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.vg-facts-table dt { color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; padding-top: 3px; }
+.vg-facts-table dd { margin: 0; font-size: 14px; line-height: 1.7; }
+.vg-list-block + .vg-list-block { margin-top: 38px; }
+.vg-list-block h3 { margin: 0 0 14px; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; }
+.vg-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-strong); }
+.vg-list li { position: relative; padding: 13px 0 13px 22px; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.6; }
+.vg-list li::before { content: ""; position: absolute; left: 0; top: 21px; width: 8px; height: 1px; background: var(--accent); }
+
+/* ---------- HSE ---------- */
+.vg-hse { background: var(--ink); color: var(--bg); }
+.vg-hse .vg-head h2 { color: var(--bg); }
+.vg-hse .vg-head > p { color: rgba(242, 237, 227, .68); }
+.vg-hse .eyebrow { color: var(--accent-2); }
+.vg-hse-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(242, 237, 227, .2); margin-bottom: clamp(36px, 5vw, 64px); }
+.vg-hse-stats div { padding: 26px 22px 0 0; }
+.vg-hse-stats b { display: block; color: var(--accent-2); font-family: 'Playfair Display', Georgia, serif; font-size: clamp(34px, 4.4vw, 58px); font-weight: 400; line-height: 1; }
+.vg-hse-stats span { display: block; margin-top: 10px; color: rgba(242, 237, 227, .7); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.vg-policies { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 5vw, 72px); }
+.vg-policies article { padding: 20px 0; border-top: 1px solid rgba(242, 237, 227, .16); }
+.vg-policies h3 { margin: 0 0 8px; font-family: 'Playfair Display', Georgia, serif; font-size: 21px; font-weight: 400; }
+.vg-policies p { margin: 0; color: rgba(242, 237, 227, .68); font-size: 13px; line-height: 1.8; }
+
+/* ---------- why us ---------- */
+.vg-why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(22px, 3vw, 44px) clamp(20px, 3vw, 40px); }
+.vg-why article { padding-top: 20px; border-top: 1px solid var(--line-strong); }
+.vg-why h3 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(21px, 2vw, 26px); font-weight: 400; letter-spacing: -.02em; }
+.vg-why p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
+
+/* ---------- MD message attribution ---------- */
+.about-statement-cite { display: block; margin-top: 22px; font-family: 'Inter', sans-serif; font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+.about-statement-cite b { display: block; color: var(--ink); font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+
+/* ---------- key contracts (portfolio) ---------- */
+.vg-contracts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); }
+.vg-contract { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); }
+.vg-contract-top { padding: 22px 24px; background: var(--ink); color: var(--accent-2); font-size: 12px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; line-height: 1.5; }
+.vg-contract-body { padding: 22px 24px 26px; }
+.vg-contract-meta { margin: 0 0 12px; color: var(--accent); font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
+.vg-contract h3 { margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 19px; font-weight: 400; line-height: 1.35; letter-spacing: -.01em; }
+.vg-evidence { margin-top: clamp(16px, 2vw, 26px); padding: clamp(24px, 3vw, 38px); background: var(--ink); color: var(--bg); }
+.vg-evidence h3 { margin: 0 0 10px; color: var(--accent-2); font-family: 'Playfair Display', Georgia, serif; font-size: 24px; font-weight: 400; }
+.vg-evidence p { margin: 0; max-width: 640px; color: rgba(242, 237, 227, .72); font-size: 13px; line-height: 1.8; }
+
+/* ---------- case studies (portfolio) ---------- */
+.vg-cases { display: grid; gap: clamp(26px, 3vw, 40px); }
+.vg-case { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(22px, 4vw, 64px); padding-top: clamp(22px, 3vw, 34px); border-top: 1px solid var(--line-strong); }
+.vg-case-meta { margin: 0 0 12px; color: var(--accent); font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; line-height: 1.7; }
+.vg-case h3 { margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(24px, 2.6vw, 34px); font-weight: 400; line-height: 1.15; letter-spacing: -.02em; }
+.vg-case dl { margin: 0; display: grid; gap: 18px; }
+.vg-case dt { margin-bottom: 6px; color: var(--accent); font-size: 10px; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; }
+.vg-case dd { margin: 0; font-size: 14px; line-height: 1.8; }
+
+/* ---------- capacity and resources (services) ---------- */
+.vg-capacity { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(22px, 3vw, 44px); }
+.vg-capacity article { padding: 22px 0; border-top: 1px solid var(--line-strong); }
+.vg-capacity h3 { margin: 0 0 8px; font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 400; letter-spacing: -.02em; }
+.vg-capacity p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.vg-special { margin-top: clamp(28px, 4vw, 48px); padding: clamp(24px, 3vw, 40px); background: var(--ink); color: var(--bg); }
+.vg-special h3 { margin: 0 0 18px; color: var(--accent-2); font-size: 11px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; }
+.vg-special ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 28px; }
+.vg-special li { position: relative; padding-left: 20px; font-size: 13px; line-height: 1.6; }
+.vg-special li::before { content: ""; position: absolute; left: 0; top: 9px; width: 8px; height: 1px; background: var(--accent-2); }
+.vg-capacity-note { margin: 18px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.vg-photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 1.6vw, 22px); margin-top: clamp(28px, 4vw, 48px); }
+.vg-photo-pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+
+/* ---------- construction scope at a glance (services) ---------- */
+.vg-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: clamp(26px, 3vw, 40px) 0 0; padding: 0; list-style: none; }
+.vg-tags li { padding: 9px 14px; border-left: 2px solid var(--accent); background: var(--surface); font-size: 12px; font-weight: 500; }
+
+/* ---------- offices (contact) ---------- */
+.vg-offices { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; }
+.vg-offices address { font-style: normal; line-height: 1.7; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 980px) {
+  .vg-head { grid-template-columns: 1fr; align-items: start; }
+  .vg-stats-grid, .vg-hse-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vg-stat:nth-child(3) { border-left: 0; }
+  .vg-stat:nth-child(n+3) { border-top: 1px solid rgba(242, 237, 227, .14); }
+  .vg-values, .vg-why, .vg-contracts, .vg-capacity { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vg-facts-grid, .vg-case { grid-template-columns: 1fr; }
+  .vg-special ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .vg-vm, .vg-values, .vg-why, .vg-contracts, .vg-capacity, .vg-policies, .vg-offices, .vg-photo-pair { grid-template-columns: 1fr; }
+  .vg-special ul { grid-template-columns: 1fr; }
+  .vg-facts-table div { grid-template-columns: 1fr; gap: 4px; }
+  .vg-hse-stats div { padding-right: 10px; }
+}
+
+/* ---------- small helpers ---------- */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* the MD quote on the About page is longer than the old one-line statement */
+.about-statement p { font-size: clamp(22px, 2.8vw, 36px); line-height: 1.3; max-width: 860px; }
+
+/* six-step process on the Services page */
+.svc-steps--six { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(26px, 3vw, 44px) clamp(18px, 2.6vw, 36px); }
+@media (max-width: 980px) { .svc-steps--six { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .svc-steps--six { grid-template-columns: 1fr; } }
+
+.contact-details address { font-style: normal; }
+
+/* ============================================================
+   SERVICES PAGE: jump menu, photo strips, industries, process flow
+   ============================================================ */
+html { scroll-padding-top: 90px; }
+
+.svc-jump { border-block: 1px solid var(--line); background: rgba(250, 246, 236, .6); }
+.svc-jump-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; padding-block: 16px; }
+.svc-jump-row span { color: var(--muted); font-size: 10px; letter-spacing: .3em; text-transform: uppercase; }
+.svc-jump-row a { padding: 6px 0; border-bottom: 1px solid transparent; font-size: 12px; font-weight: 500; letter-spacing: .06em; transition: color .3s, border-color .3s; }
+.svc-jump-row a:hover { color: var(--accent); border-color: var(--accent); }
+
+/* photo strip inside each service */
+.svc-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 22px 0 6px; }
+.svc-strip figure { margin: 0; }
+.svc-strip img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--bg-3); }
+.svc-strip figcaption { margin-top: 6px; color: var(--muted); font-size: 10px; letter-spacing: .06em; line-height: 1.4; }
+
+/* industries */
+.ind-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin-bottom: 36px; background: var(--line); border: 1px solid var(--line); }
+.ind { display: flex; flex-direction: column; padding: 26px 22px 24px; background: var(--bg); transition: background .35s var(--ease); }
+.ind:hover { background: var(--surface); }
+.ind span { margin-bottom: 18px; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .18em; }
+.ind h3 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; }
+.ind p { margin: 0 0 18px; color: var(--muted); font-size: 12px; line-height: 1.75; }
+.ind b { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); font-size: 10px; font-weight: 600; letter-spacing: .1em; line-height: 1.7; text-transform: uppercase; color: var(--ink-2); }
+
+/* process flow */
+.flow { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0; margin: 0 0 clamp(30px, 4vw, 50px); padding: 0; list-style: none; counter-reset: none; }
+.flow::before { content: ""; position: absolute; left: 0; right: 0; top: 52px; height: 1px; background: var(--line-strong); }
+.flow-step { position: relative; padding: 0 clamp(10px, 1.4vw, 20px) 0 0; }
+.flow-phase { display: block; height: 22px; color: var(--muted); font-size: 10px; letter-spacing: .26em; text-transform: uppercase; }
+.flow-num { position: relative; z-index: 1; display: grid; place-items: center; width: 60px; height: 60px; margin: 6px 0 18px -2px; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--bg); color: var(--accent); font-family: 'Playfair Display', Georgia, serif; font-size: 20px; transition: background .3s, color .3s, border-color .3s; }
+.flow-step:hover .flow-num { background: var(--ink); color: var(--accent-2); border-color: var(--ink); }
+.flow-step--make .flow-num { background: var(--surface); }
+.flow-step--hand .flow-num { background: var(--bg-2); }
+.flow-step h3 { margin: 0 0 8px; font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; }
+.flow-step p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+
+.flow-assure { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2vw, 28px); }
+.flow-assure > div { padding: clamp(22px, 2.6vw, 34px); background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--accent); }
+.flow-assure h3 { margin: 0 0 14px; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; }
+.flow-assure ul { margin: 0; padding: 0; list-style: none; }
+.flow-assure li { position: relative; padding: 9px 0 9px 20px; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.6; }
+.flow-assure li::before { content: ""; position: absolute; left: 0; top: 19px; width: 8px; height: 1px; background: var(--accent); }
+
+@media (max-width: 1100px) {
+  .ind-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 38px; }
+  .flow::before { display: none; }
+}
+@media (max-width: 640px) {
+  .ind-grid, .flow-assure { grid-template-columns: 1fr; }
+  .flow { grid-template-columns: 1fr; padding-left: 0; }
+  .flow-step { display: grid; grid-template-columns: 60px 1fr; column-gap: 16px; padding: 0; }
+  .flow-phase { grid-column: 2; grid-row: 1; height: auto; margin-bottom: 4px; }
+  .flow-num { grid-column: 1; grid-row: 1 / span 3; margin: 0; }
+  .flow-step h3, .flow-step p { grid-column: 2; }
+  .svc-strip { gap: 6px; }
+  .svc-jump-row { gap: 4px 16px; }
+}

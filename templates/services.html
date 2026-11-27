@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Construction Management, Interior Design and Furniture Production — one connected approach from Verrazzano & Grit." />
+  <meta name="description" content="Building, civil and renovation works, interior construction and fit-out, bespoke furniture design and manufacture, and facility maintenance from Verrazano & Grit Limited." />
   <meta name="theme-color" content="#f2ede3" />
   <title>Services — Verrazzano &amp; Grit</title>
 
@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v=static_v('css/style.css')) }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/services.css', v=static_v('css/services.css')) }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css', v=static_v('css/profile.css')) }}">
   <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="services-page">
@@ -47,14 +48,13 @@
 
         <div class="services-hero-side">
           <p class="services-hero-lead">
-            Construction Management, Interior Design and Furniture Production — each with its own
-            role, connected through one considered approach to spaces.
+            Building and civil works, renovation, interior fit-out, bespoke furniture and facility maintenance, under one accountable contractor from brief to handover.
           </p>
 
           <ol class="services-hero-index" aria-label="Services index">
-            <li><span>01</span> Construction Management</li>
-            <li><span>02</span> Interior Design</li>
-            <li><span>03</span> Furniture Production</li>
+            <li><span>01</span> Building, Civil and Renovation Works</li>
+            <li><span>02</span> Interior Construction and Fit-out</li>
+            <li><span>03</span> Bespoke Furniture Design and Manufacture</li>
           </ol>
         </div>
       </div>
@@ -72,21 +72,21 @@
             <li class="svc-item is-active">
               <button class="svc-head" type="button"
                       id="svc-btn-1" aria-expanded="true" aria-controls="svc-panel-1"
-                      data-label="Construction Management">
+                      data-label="Building, Civil and Renovation Works">
                 <span class="svc-num">01</span>
-                <span class="svc-name">Construction<br>Management</span>
+                <span class="svc-name">Building, Civil and<br>Renovation Works</span>
                 <span class="svc-plus" aria-hidden="true"></span>
               </button>
               <div class="svc-body" id="svc-panel-1" role="region" aria-labelledby="svc-btn-1">
                 <div>
-                  <p>Planning, coordination and project oversight that bring people, programme,
-                     budget and quality into focus throughout delivery — from the initial brief
-                     through to final handover.</p>
+                  <p>Our civil and structural teams deliver the core of every building: the ground it stands on, the structure that carries it and the drainage and external works that protect it. Work is executed to approved engineering drawings and specifications, Nigerian building codes and client standards, with materials tested and every stage inspected before the next begins.</p>
                   <ul class="svc-includes" aria-label="What is included">
-                    <li>Programme and budget planning</li>
-                    <li>Contractor and supplier coordination</li>
-                    <li>Site supervision and quality checks</li>
-                    <li>Progress reporting through to handover</li>
+                    <li>Demolition, site preparation and earthworks</li>
+                    <li>Foundations, piling and reinforced concrete structures</li>
+                    <li>Blockwork, structural steel, roofing, drainage and external works</li>
+                    <li>Renovation and rehabilitation of institutional and public buildings</li>
+                    <li>Quantity surveying, BOQs and project management</li>
+                    <li>Facility and real estate maintenance</li>
                   </ul>
                   <a class="svc-link" href="{{ url_for('portfolio') }}">See selected work <span aria-hidden="true">↗</span></a>
                 </div>
@@ -96,20 +96,21 @@
             <li class="svc-item">
               <button class="svc-head" type="button"
                       id="svc-btn-2" aria-expanded="false" aria-controls="svc-panel-2"
-                      data-label="Interior Design">
+                      data-label="Interior Construction and Fit-out">
                 <span class="svc-num">02</span>
-                <span class="svc-name">Interior<br>Design</span>
+                <span class="svc-name">Interior Construction<br>and Fit-out</span>
                 <span class="svc-plus" aria-hidden="true"></span>
               </button>
               <div class="svc-body" id="svc-panel-2" role="region" aria-labelledby="svc-btn-2">
                 <div>
-                  <p>Developing layouts, materials, lighting and finishes into cohesive, functional
-                     spaces shaped around the brief — resolved in every detail.</p>
+                  <p>We take empty shells and tired spaces through to fully operational workplaces. Every project is delivered against an agreed design, bill of quantities and programme, with a single site team accountable from mobilisation to handover.</p>
                   <ul class="svc-includes" aria-label="What is included">
-                    <li>Space planning and layouts</li>
-                    <li>Material, finish and colour selection</li>
-                    <li>Lighting and ceiling design</li>
-                    <li>3D visuals before anything is built</li>
+                    <li>Turnkey office fit-out, including space planning and layout design</li>
+                    <li>Partitioning and glazing: framed and frameless 10 mm tempered glass, fire-rated gypsum, acoustic insulation</li>
+                    <li>Doors and aluminium works</li>
+                    <li>Ceilings, walls and floors, with electrical works and lighting</li>
+                    <li>Kitchenettes and fittings</li>
+                    <li>Branding, interior decor and building maintenance</li>
                   </ul>
                   <a class="svc-link" href="{{ url_for('portfolio') }}">See selected work <span aria-hidden="true">↗</span></a>
                 </div>
@@ -119,20 +120,21 @@
             <li class="svc-item">
               <button class="svc-head" type="button"
                       id="svc-btn-3" aria-expanded="false" aria-controls="svc-panel-3"
-                      data-label="Furniture Production">
+                      data-label="Bespoke Furniture Design and Manufacture">
                 <span class="svc-num">03</span>
-                <span class="svc-name">Furniture<br>Production</span>
+                <span class="svc-name">Bespoke Furniture<br>Design and Manufacture</span>
                 <span class="svc-plus" aria-hidden="true"></span>
               </button>
               <div class="svc-body" id="svc-panel-3" role="region" aria-labelledby="svc-btn-3">
                 <div>
-                  <p>Producing furniture and considered pieces with attention to proportion,
-                     material, function and finish — built to be lived with.</p>
+                  <p>Furniture is where Verrazano &amp; Grit began, and it remains at the heart of what we do. Every piece is designed to the client's space, brand and use, then produced in our workshop with CAD/CAM precision. Manufacturing locally gives our clients shorter lead times, lower cost and the freedom to specify exactly what they need.</p>
                   <ul class="svc-includes" aria-label="What is included">
-                    <li>Bespoke desks, beds, wardrobes and cabinetry</li>
-                    <li>Upholstery and finishing</li>
-                    <li>Made to the dimensions of the space</li>
-                    <li>Delivery and installation</li>
+                    <li>Office furniture: executive desks, workstations, conference tables and reception desks</li>
+                    <li>School and auditorium furniture, including fixed and tip-up seating</li>
+                    <li>Laboratory furniture: benches, cabinets and storage</li>
+                    <li>Hotel and home furniture, wardrobes and kitchens</li>
+                    <li>Cafeterias, lounges and kitchenette joinery</li>
+                    <li>CAD drawings, CAM production, workshop inspection, delivery and installation by our own crews</li>
                   </ul>
                   <a class="svc-link" href="{{ url_for('portfolio') }}">See selected work <span aria-hidden="true">↗</span></a>
                 </div>
@@ -145,7 +147,7 @@
             <img class="is-active" src="{{ url_for('static', filename='media/construct.jpg') }}" alt="">
             <img src="{{ url_for('static', filename='media/office.jpg') }}" alt="">
             <img src="{{ url_for('static', filename='media/couch.png') }}" alt="" data-fit="contain">
-            <span class="svc-media-label">Construction Management</span>
+            <span class="svc-media-label">Building, Civil and Renovation Works</span>
           </div>
 
         </div>
@@ -170,7 +172,7 @@
         <div class="models-grid">
           <article class="model reveal">
             <h3>A single discipline</h3>
-            <p>Bring us in for one part of the work: managing the build, designing the interior or producing the furniture.</p>
+            <p>Bring us in for one part of the work: building and civil works, interior fit-out, bespoke furniture or maintenance.</p>
             <ul>
               <li>Clear, defined scope</li>
               <li>Works alongside your own team or contractors</li>
@@ -190,7 +192,7 @@
 
           <article class="model reveal">
             <h3>The whole project</h3>
-            <p>Construction management, interior design and furniture production under one roof, from the first brief to handover.</p>
+            <p>Build, renovate, fit out, furnish and maintain under one contract, from the first brief to handover and beyond.</p>
             <ul>
               <li>One team accountable for the result</li>
               <li>Programme, budget and quality managed together</li>
@@ -209,34 +211,21 @@
         </figure>
 
         <div class="services-spaces-copy reveal">
-          <p class="eyebrow">Where we work</p>
-          <h2 id="services-spaces-title">Offices, homes, shops<br>and <em>hospitality.</em></h2>
+          <p class="eyebrow">Industries we serve</p>
+          <h2 id="services-spaces-title">Trusted across sectors<br>that demand <em>excellence.</em></h2>
           <p class="services-spaces-intro">
-            Our projects across Abuja and Lagos cover a wide range of spaces. Each one starts from how
-            the space will be used.
+            We deliver to the standards of multinational corporations, oil and gas companies, financial institutions and government agencies, adapting our approach to each client's procurement, compliance and brand requirements.
           </p>
 
           <ul class="spaces-list">
-            <li>
-              <h3>Offices and institutions</h3>
-              <p>Corporate headquarters, boardrooms, reception areas, government offices and schools.</p>
-            </li>
-            <li>
-              <h3>Residences</h3>
-              <p>Apartments and private houses, including bedrooms, wardrobes and bespoke living spaces.</p>
-            </li>
-            <li>
-              <h3>Kitchens</h3>
-              <p>Custom cabinetry, island units and storage planned around the way the kitchen is used.</p>
-            </li>
-            <li>
-              <h3>Retail and hospitality</h3>
-              <p>Shop interiors, display units, counters and hotel guest rooms.</p>
-            </li>
-            <li>
-              <h3>Technical rooms</h3>
-              <p>Control rooms, monitoring desks and equipment housing for round-the-clock operations.</p>
-            </li>
+            <li><h3>Oil, Gas and Energy</h3><p>Offices, operations bases and staff facilities for operators, oil and gas service companies and contractors, built to client HSE and quality requirements.</p></li>
+            <li><h3>Technology and Mobility</h3><p>Brand-led headquarters, driver hubs and agile workspaces for fast-growing technology companies.</p></li>
+            <li><h3>Financial and Professional Services</h3><p>Executive suites, boardrooms and open offices for investment, advisory and holding companies.</p></li>
+            <li><h3>Government and Public Sector</h3><p>Offices, training centres and public-facing facilities for ministries, departments and agencies.</p></li>
+            <li><h3>Education and Institutional Infrastructure</h3><p>Renovation and rehabilitation of classrooms and institutional buildings, laboratories, workshops, tech hubs, auditoriums and school furniture.</p></li>
+            <li><h3>Construction and Real Estate</h3><p>Building, renovation, fit-out and maintenance partner to developers, contractors and property owners.</p></li>
+            <li><h3>Hospitality and Retail</h3><p>Shop interiors, pastry and food outlets, hotel and lounge furniture.</p></li>
+            <li><h3>Residential</h3><p>Kitchens, wardrobes, home offices and complete interior design for private homes.</p></li>
           </ul>
 
           <a class="svc-link" href="{{ url_for('portfolio') }}">Browse the portfolio <span aria-hidden="true">↗</span></a>
@@ -250,40 +239,72 @@
         <div class="services-method-head reveal">
           <div>
             <p class="eyebrow">Our approach</p>
-            <h2 id="services-method-title">From first thought<br>to <em>final detail</em>.</h2>
+            <h2 id="services-method-title">A disciplined process<br>from brief to <em>handover.</em></h2>
           </div>
           <p class="services-method-lead">
-            Every project begins with its own brief. Our approach is to understand it clearly,
-            give the work a considered direction, and keep the different elements connected
-            as the project develops.
+            Quality is built in at every stage, from material selection to final snagging.
+            Safety is a core value, not a contract clause: our HSE function reports directly to the
+            Managing Director and covers every office, workshop and project site.
           </p>
         </div>
 
-        <ol class="svc-steps reveal">
-          <li>
-            <span class="svc-step-num">01</span>
-            <h3>Understand the brief</h3>
-            <p>Clarify the purpose, priorities and practical needs of the space.</p>
-          </li>
-          <li>
-            <span class="svc-step-num">02</span>
-            <h3>Shape the direction</h3>
-            <p>Bring the design intent, materials and key decisions into focus.</p>
-          </li>
-          <li>
-            <span class="svc-step-num">03</span>
-            <h3>Coordinate the work</h3>
-            <p>Connect the people, production and on-site activities involved in delivery.</p>
-          </li>
-          <li>
-            <span class="svc-step-num">04</span>
-            <h3>Resolve the details</h3>
-            <p>Keep function, finish and the overall vision in view through to completion.</p>
-          </li>
+        <ol class="svc-steps svc-steps--six reveal">
+          <li><span class="svc-step-num">01</span><h3>Brief and Site Survey</h3><p>We understand the client's needs, measure the space and confirm constraints, approvals and timelines.</p></li>
+          <li><span class="svc-step-num">02</span><h3>Design and Costing</h3><p>Layout, design and a detailed bill of quantities, agreed before any commitment.</p></li>
+          <li><span class="svc-step-num">03</span><h3>Procurement and Production</h3><p>Materials sourced and furniture manufactured in our workshop against an approved programme.</p></li>
+          <li><span class="svc-step-num">04</span><h3>Site Execution</h3><p>Supervised site teams deliver works to method statements, permits and daily progress tracking.</p></li>
+          <li><span class="svc-step-num">05</span><h3>Quality and Handover</h3><p>Snagging, testing and client inspection before practical completion and handover.</p></li>
+          <li><span class="svc-step-num">06</span><h3>Aftercare</h3><p>Defects liability support of up to 12 months and ongoing maintenance on request.</p></li>
         </ol>
       </div>
     </section>
 
+
+    <!-- ============ CAPACITY AND RESOURCES ============ -->
+    <section class="services-capacity section-pad" aria-labelledby="services-capacity-title">
+      <div class="wrap">
+        <div class="vg-head reveal">
+          <div>
+            <p class="eyebrow">Capacity and resources</p>
+            <h2 id="services-capacity-title">The resources to<br><em>deliver at scale.</em></h2>
+          </div>
+          <p>Our delivery capacity combines our own workforce and production workshop with an established network of specialist partners and approved equipment suppliers, mobilised to match the size and location of each project.</p>
+        </div>
+
+        <div class="vg-capacity reveal">
+          <article><h3>Production Workshop</h3><p>CAD design office and CNC/CAM machinery, woodworking saws and finishing lines for furniture, joinery, wall finishes and partitions, with pre-assembly and inspection before dispatch.</p></article>
+          <article><h3>Piling and Foundations</h3><p>Bored piling rigs up to 600 mm diameter, tremie concreting sets, pile load and integrity testing systems, and service cranes.</p></article>
+          <article><h3>Earthworks and Haulage</h3><p>Hydraulic excavators, backhoe loaders, tipper trucks, vibratory rollers and water tankers for site preparation, excavation and external works.</p></article>
+          <article><h3>Concrete and Structures</h3><p>Concrete transit mixers and pumps, poker vibrators, rebar cutting and bending machines, formwork and scaffolding systems, material hoists and welding plant.</p></article>
+          <article><h3>Survey and Quality Control</h3><p>Total stations and automatic levels for setting out, with concrete slump and cube testing equipment and calibrated measuring tools.</p></article>
+          <article><h3>Testing and Commissioning</h3><p>Electrical insulation, earthing and functional test sets, pressure and leak testing for plumbing, fibre and copper cable certifiers, and solar system analysers.</p></article>
+        </div>
+
+        <div class="vg-special reveal">
+          <h3>Specialist installation capability</h3>
+          <ul>
+            <li>Solar power and renewable energy systems</li>
+            <li>Structured ICT cabling, networks and ICT hubs</li>
+            <li>Standby generators and changeover systems</li>
+            <li>Water supply, storage, pumping and treatment</li>
+            <li>Fire alarm, panic alarm and public-address systems</li>
+            <li>Laboratory, workshop and classroom equipment</li>
+          </ul>
+        </div>
+        <p class="vg-capacity-note">Plant is drawn from company-owned, specialist partner and approved rental resources. Equipment requiring statutory inspection is certified before use.</p>
+
+        <div class="vg-photo-pair reveal">
+          <img src="{{ url_for('static', filename='media/vg-workshop-preassembly.jpg') }}" alt="Furniture and joinery pre-assembled in the production workshop" loading="lazy">
+          <img src="{{ url_for('static', filename='media/vg-workshop-installation.jpg') }}" alt="Our crew installing timber-finish joinery on site" loading="lazy">
+        </div>
+
+        <ul class="vg-tags reveal" aria-label="Construction scope at a glance">
+          <li>Demolition</li><li>Excavation</li><li>Earthworks</li><li>Piling</li><li>Foundations</li><li>Reinforced Concrete</li><li>Blockwork</li>
+          <li>Plastering and Rendering</li><li>Screeding</li><li>Structural Steel</li><li>Roofing</li><li>Waterproofing</li><li>Drainage</li><li>Culverts</li>
+          <li>Septic Tanks</li><li>Interlocking Paving</li><li>Access Roads</li><li>Fencing and Gates</li><li>Structural Repairs</li><li>Underpinning</li>
+        </ul>
+      </div>
+    </section>
 
     <!-- ============ FAQ ============ -->
     <section class="services-faq section-pad" aria-labelledby="services-faq-title">
@@ -297,11 +318,11 @@
         <div class="faq-list reveal">
           <details class="faq-item" open>
             <summary>Can I hire you for just one service?</summary>
-            <p>Yes. Construction management, interior design and furniture production can each be taken on their own. Many projects begin with one and add the others as they develop.</p>
+            <p>Yes. Building and civil works, interior fit-out, bespoke furniture and facility maintenance can each be taken on their own. Many projects begin with one and add the others as they develop.</p>
           </details>
           <details class="faq-item">
             <summary>Where do you work?</summary>
-            <p>Our projects are in Abuja and Lagos. If your project is elsewhere, tell us about it and we will discuss what is possible.</p>
+            <p>We have offices in Lagos and Abuja, and our project teams deliver and provide aftercare across states in Nigeria.</p>
           </details>
           <details class="faq-item">
             <summary>Do you make furniture for spaces you did not design?</summary>
@@ -309,7 +330,11 @@
           </details>
           <details class="faq-item">
             <summary>Can I see examples of your work?</summary>
-            <p>The portfolio shows offices, residences, shops and hospitality spaces, with photographs for every project. You can open each one to see the full gallery.</p>
+            <p>The portfolio shows key contracts, case studies, offices, residences, shops and civil works, with photographs for each project. Letters of award, purchase orders, contracts and completion records can be provided on request.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is there support after handover?</summary>
+            <p>Yes. We offer defects liability support of up to 12 months after handover, and ongoing planned and reactive maintenance on request.</p>
           </details>
           <details class="faq-item">
             <summary>How do we get started?</summary>
@@ -350,7 +375,7 @@
       </div>
       <div class="foot-bottom">
         <span>© <span id="year"></span> Verrazzano &amp; Grit. All rights reserved.</span>
-        <span>Construction Management · Interior Design · Furniture Production</span>
+        <span>Building and Civil Works · Renovation · Interior Fit-out · Bespoke Furniture · Facility Maintenance</span>
       </div>
     </div>
   </footer>

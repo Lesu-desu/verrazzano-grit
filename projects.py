@@ -17,6 +17,9 @@ Photos:
 - 29.jpg to 32.jpg  -> Lekki Residence
 - 34.jpg to 41.jpg  -> Bolt HQ                                         (33.jpg is not used)
 
+Profile photos (added from the Nov 2026 company profile): vg-*.jpg
+- Each vg-*.jpg name describes the photo. They are listed per project in PROJECTS below.
+
 Videos:
 - mainstreet.mp4    -> Mainstreet Capital
 - tour.mp4          -> Residential House & Featured Site Walkthrough
@@ -49,6 +52,8 @@ GROUPS = [
     "Retail & Hospitality",
     "Residential",
     "Technical",
+    "Civil & Structural",
+    "Furniture & Joinery",
 ]
 
 # Page-wide hero & closing CTA background images
@@ -72,11 +77,15 @@ WALKTHROUGH = {
 HOME_GALLERY = [
     # EDIT the category and title of each line so they describe the photo.
     {"image": "42.jpg", "category": "INTERIOR DESIGN",        "title": "Interior Spaces"},
-    {"image": "43.jpg", "category": "CONSTRUCTION MANAGEMENT", "title": "Workplace Fit-out"},
+    {"image": "43.jpg", "category": "INTERIOR CONSTRUCTION AND FIT-OUT", "title": "Workplace Fit-out"},
     {"image": "44.jpg", "category": "INTERIOR DESIGN",        "title": "Residential Interiors"},
-    {"image": "45.jpg", "category": "FURNITURE PRODUCTION",   "title": "Bespoke Joinery"},
-    {"image": "46.jpg", "category": "CONSTRUCTION MANAGEMENT", "title": "Finished Spaces"},
+    {"image": "45.jpg", "category": "BESPOKE FURNITURE",   "title": "Bespoke Joinery"},
+    {"image": "46.jpg", "category": "INTERIOR CONSTRUCTION AND FIT-OUT", "title": "Finished Spaces"},
     {"image": "30.jpg", "category": "INTERIOR DESIGN",        "title": "Lekki Residence"},
+    # From the company profile
+    {"image": "vg-bolt-lounge.jpg",        "category": "INTERIOR CONSTRUCTION AND FIT-OUT", "title": "Reception and Lounge, Bolt Lagos Office"},
+    {"image": "vg-civil-earthworks.jpg",   "category": "BUILDING, CIVIL AND RENOVATION WORKS", "title": "Earthworks on a Lagos Construction Site"},
+    {"image": "vg-parastatal-office.jpg",  "category": "INTERIOR CONSTRUCTION AND FIT-OUT", "title": "Federal Government Parastatal, Abuja"},
 ]
 
 # ---------------------------------------------------------------
@@ -88,24 +97,26 @@ CLIENTS = [
     "Bolt",
     "Moniepoint",
     "PricewaterhouseCoopers",
-    "Infinera Agribusiness Ltd",
-    "Quanteq Technology",
+    "Mainstreet Capital",
+    "TigerLogic Africa",
+    "CraigWal PetroShore",
+    "Government of Nigeria Projects",   # government clients are deliberately not named
+    "FCT Administration",
+    "VIO",
+    "All Things Contracting",
     "Nigerstar 7",
     "Ibile Holdings",
-    "Zephr Training Center",
-    "Whanedoe",
-    "ATC",
-    "Meed Networks",
-    "Kitchen Muse",
-    "Mainstreet Capital",
-    "YF Construction",
-    "SERPLAT",
-    "Athena Centre",
-    "FCTA",
-    "VIO",
+    "Infinera Agribusiness",
+    "Quanteq Technology",
     "One Kobo Technologies",
-    "Kids & Bibs Preparatory",
-    "Kids & Bibs Pre-school",
+    "YF Construction",
+    "Serplat",
+    "Zephyr Training Center",
+    "Athena Centre",
+    "Meed Networks",
+    "Whanedoe",
+    "Kitchen Muse",
+    "Kids and Bibs",
     "Private Homes",
     "Private Shops",
 ]
@@ -115,10 +126,10 @@ PROJECTS = [
         "name": "Mainstreet Capital",
         "category": "Corporate Fit-Out & Furnishing",
         "group": "Office & Institutional",
-        "location": "Abuja",
+        "location": "Central Business District, Abuja · 2025",
         "images": [f"{i}.jpg" for i in range(1, 7)],
         "videos": ["mainstreet.mp4"],
-        "desc": "Complete corporate office turnkey fit-out with bespoke executive desks, boardroom furniture, and custom workstations.",
+        "desc": "Building and fit-out of the Abuja office, 6th Floor, Sterling Plaza, with bespoke executive desks, boardroom furniture and custom workstations.",
         "featured": True,
     },
     {
@@ -161,15 +172,162 @@ PROJECTS = [
         "name": "Bolt HQ",
         "category": "Corporate Fit-Out & Furnishing",
         "group": "Office & Institutional",
-        "location": "",   # EDIT: add the city, e.g. "Lagos". Leave empty to show no location line.
+        "location": "Lagos",
         "images": [f"{i}.jpg" for i in range(34, 42)],
         "videos": [],
-        "desc": "Corporate headquarters office fit-out and furnishing.",   # EDIT: describe the actual work
+        "desc": "Corporate office fit-out and furnishing for Bolt App Support Nigeria, Lagos.",
+    },
+    # ---------------- FROM THE NOV 2026 COMPANY PROFILE ----------------
+    {
+        "name": "Bolt Lagos Office, The Post Square",
+        "category": "Corporate Fit-Out & Furnishing",
+        "group": "Office & Institutional",
+        "location": "Victoria Island, Lagos · 2023",
+        "images": ["vg-bolt-post-square.jpg", "vg-bolt-lounge.jpg", "vg-glass-bolt-corridor.jpg", "vg-glass-bolt-door.jpg"],
+        "videos": [],
+        "desc": "Building and fit-out of a 362 sqm Lagos office for Bolt App Support Nigeria, with framed 10 mm tempered glass partitions and integrated doors.",
+    },
+    {
+        "name": "Bolt Main Office, Lekki",
+        "category": "Design, Furnishing & Fit-Out",
+        "group": "Office & Institutional",
+        "location": "Lekki, Lagos · 2026",
+        "images": ["vg-bolt-lekki-office.jpg"],
+        "videos": [],
+        "desc": "Set-up of the new Lagos main office for Bolt App Support Nigeria: design, furnishing, acoustic ceiling and partitions.",
+    },
+    {
+        "name": "Bolt Driver Engagement Centre",
+        "category": "Workplace Fit-Out",
+        "group": "Office & Institutional",
+        "location": "Lekki, Lagos",
+        "images": ["vg-bolt-driver-reception.jpg", "vg-bolt-driver-waiting.jpg"],
+        "videos": [],
+        "desc": "Reception, waiting area, workstations and glazed offices for Bolt's driver hub.",
+    },
+    {
+        "name": "VIO Driver Training Centre",
+        "category": "Public Sector Training Facility",
+        "group": "Office & Institutional",
+        "location": "Lugbe, Abuja",
+        "images": ["vg-vio-training-1.jpg", "vg-vio-training-2.jpg"],
+        "videos": [],
+        "desc": "Training room furniture, workstations and offices for a public sector training facility.",
+    },
+    {
+        "name": "Federal Government Parastatal",
+        "category": "Executive Offices & Conference Room",
+        "group": "Office & Institutional",
+        "location": "Abuja",
+        "images": ["vg-parastatal-office.jpg", "vg-parastatal-conference.jpg", "vg-parastatal-executive.jpg"],
+        "videos": [],
+        "desc": "Executive offices, conference room and open office furniture with feature ceilings and lighting.",
+    },
+    {
+        "name": "Conference and Meeting Rooms",
+        "category": "Corporate Interiors",
+        "group": "Office & Institutional",
+        "location": "",
+        "images": ["vg-conference-1.jpg", "vg-conference-2.jpg"],
+        "videos": [],
+        "desc": "Boardroom tables, seating, acoustic wall finishes and linear lighting for corporate clients.",
+    },
+    {
+        "name": "Open Plan Workstations",
+        "category": "Corporate Interiors",
+        "group": "Office & Institutional",
+        "location": "",
+        "images": ["vg-openplan-1.jpg", "vg-openplan-2.jpg"],
+        "videos": [],
+        "desc": "Benching workstations and general work areas designed for density, cable management and collaboration.",
+    },
+    {
+        "name": "Staff Lounges and Cafeterias",
+        "category": "Kitchenette Joinery & Seating",
+        "group": "Office & Institutional",
+        "location": "",
+        "images": ["vg-staff-kitchen.jpg", "vg-furn-cafeteria.jpg"],
+        "videos": [],
+        "desc": "Kitchenette joinery, cafeteria seating and breakout spaces.",
+    },
+    {
+        "name": "Glass Partitions: PwC and Ibile Holdings",
+        "category": "Partitioning & Glazing",
+        "group": "Office & Institutional",
+        "location": "Victoria Island, Lagos",
+        "images": ["vg-glass-pwc.jpg", "vg-glass-ibile.jpg"],
+        "videos": [],
+        "desc": "Frosted glass partitions for PwC, Victoria Island, and glass and board partitions for Ibile Holdings.",
+    },
+    {
+        "name": "Tech Hub and School Interiors",
+        "category": "Learning Spaces",
+        "group": "Office & Institutional",
+        "location": "",
+        "images": ["vg-techhub.jpg", "vg-school-nook.jpg"],
+        "videos": [],
+        "desc": "Collaborative workspaces, reading nooks, shelving and school furniture.",
+    },
+    {
+        "name": "Shop Design and Interiors",
+        "category": "Retail Fit-Out",
+        "group": "Retail & Hospitality",
+        "location": "",
+        "images": ["vg-shop-1.jpg", "vg-shop-2.jpg"],
+        "videos": [],
+        "desc": "Retail and pastry shop interiors including counters, display joinery and finishes.",
+    },
+    {
+        "name": "Residential Kitchens and Wardrobes",
+        "category": "Bespoke Joinery",
+        "group": "Residential",
+        "location": "",
+        "images": ["vg-kitchen-residential.jpg", "vg-wardrobe-residential.jpg"],
+        "videos": [],
+        "desc": "Fitted kitchens, closets, shelving and drawers for private residences.",
+    },
+    {
+        "name": "Interior Design and Decoration",
+        "category": "Interior Design",
+        "group": "Residential",
+        "location": "",
+        "images": ["vg-interior-living.jpg", "vg-interior-boardroom.jpg"],
+        "videos": [],
+        "desc": "Complete living spaces and work areas designed, furnished and finished by our team.",
+    },
+    {
+        "name": "Civil and Structural Works",
+        "category": "Building, Civil & Renovation Works",
+        "group": "Civil & Structural",
+        "location": "Nigeria",
+        "images": ["vg-civil-excavator.jpg", "vg-civil-earthworks.jpg", "vg-civil-site-prep.jpg",
+                   "vg-civil-concrete-plant.jpg", "vg-civil-drainage.jpg", "vg-civil-asphalt.jpg"],
+        "videos": [],
+        "desc": "Site clearance, excavation and earthworks, concrete, drainage, kerbs and asphalt surfacing, executed to approved engineering drawings with every stage inspected before the next begins.",
+    },
+    {
+        "name": "Production Workshop",
+        "category": "Bespoke Furniture Design & Manufacture",
+        "group": "Furniture & Joinery",
+        "location": "",
+        "images": ["vg-workshop-cad.jpg", "vg-workshop-preassembly.jpg", "vg-workshop-installation.jpg"],
+        "videos": [],
+        "desc": "Concept and technical drawings in CAD, precision cutting on CAM machinery, pre-assembly and inspection at the workshop, then delivery and installation by our own crews.",
+    },
+    {
+        "name": "Bespoke Furniture Range",
+        "concept": True,   # product renders from the company profile, not photographs of installed work
+        "category": "Bespoke Furniture Design & Manufacture",
+        "group": "Furniture & Joinery",
+        "location": "",
+        "images": ["vg-furn-office.jpg", "vg-furn-auditorium.jpg", "vg-furn-school.jpg", "vg-furn-laboratory.jpg", "vg-furn-hotel-home.jpg"],
+        "videos": [],
+        "desc": "Office, auditorium, school, laboratory, hotel and home furniture, designed to the client's space, brand and use, then produced in our workshop.",
     },
     {
         "name": "Executive Boardroom Fit-Out",
         "concept": True,   # AI-generated visualisation, shown in its own section
-        "category": "Construction Management & Fit-Out",
+        "category": "Interior Construction & Fit-Out",
         "group": "Office & Institutional",
         "location": "Central Business District, Abuja",
         "images": ["28.jpg"],
@@ -189,7 +347,7 @@ PROJECTS = [
     {
         "name": "Commercial Reception & Lobby Outfitting",
         "concept": True,   # AI-generated visualisation, shown in its own section
-        "category": "Construction Management & Fit-Out",
+        "category": "Interior Construction & Fit-Out",
         "group": "Office & Institutional",
         "location": "Victoria Island, Lagos",
         "images": ["26.jpg"],
@@ -206,6 +364,47 @@ PROJECTS = [
         "videos": [],
         "desc": "Post-shell interior outfitting including floating architectural credenza, custom timber wall cladding, and indirect cove lighting systems.",
     },
+]
+
+
+# ---------------------------------------------------------------
+# PORTFOLIO PAGE: "Key contracts" and "Case studies" (Nov 2026 company profile).
+# The government clients are deliberately NOT named; they appear as
+# "Government of Nigeria Project". Do not add their names back.
+# ---------------------------------------------------------------
+KEY_CONTRACTS = [
+    {"client": "TigerLogic Africa", "where": "Victoria Island, Lagos", "year": "2026",
+     "title": "Interior Fit-out Works, 4th Floor, The Post Square"},
+    {"client": "Government of Nigeria Project", "where": "Lafia, Nasarawa State", "year": "2024",
+     "title": "Construction of Two Blocks of Two Classrooms with Office, Store, Furnishing and Solar Power"},
+    {"client": "Government of Nigeria Project", "where": "Kwara State", "year": "2023",
+     "title": "Construction and Installation of Small Milk Processing Plants for Cluster Dairy Farmers"},
+    {"client": "Mainstreet Capital", "where": "Central Business District, Abuja", "year": "2025",
+     "title": "Building and Fit-out of Abuja Office, 6th Floor, Sterling Plaza"},
+    {"client": "CraigWal PetroShore", "where": "Victoria Island, Lagos", "year": "2026",
+     "title": "Office Furnishing and Fit-out, Frameless Glass Partitions and Wall Cladding"},
+    {"client": "Bolt App Support Nigeria", "where": "Victoria Island, Lagos", "year": "2023",
+     "title": "Building and Fit-out of 362 sqm Lagos Office, The Post Square"},
+    {"client": "Bolt App Support Nigeria", "where": "Lekki, Lagos", "year": "2026",
+     "title": "Set-up of New Lagos Main Office: Design, Furnishing, Acoustic Ceiling and Partitions"},
+]
+
+CASE_STUDIES = [
+    {"client": "Government of Nigeria Project", "where": "Lafia, Nasarawa State", "year": "2024",
+     "title": "New Classroom Blocks for Public Schools",
+     "brief": "Construct two blocks of two classrooms, each with an office and store, at two schools in Lafia.",
+     "scope": "Complete building construction, furnishing and installation of solar power at both schools, under a fixed-price contract with a 24-week completion period.",
+     "why": "Awarded by a Federal Government tenders board, demonstrating our capability in public-sector educational infrastructure and renewable power."},
+    {"client": "Government of Nigeria Project", "where": "Kwara State", "year": "2023",
+     "title": "Small Milk Processing Plants for Cluster Dairy Farmers",
+     "brief": "Construct and install small-scale milk processing plants to support cluster dairy farmers in Kwara State.",
+     "scope": "Construction and installation works executed in strict compliance with the BOQ, under a fixed-price contract with an 18-week completion period.",
+     "why": "Awarded by a Ministerial Tenders Board, demonstrating capability in agro-industrial facilities and equipment installation."},
+    {"client": "TigerLogic Africa", "where": "The Post Square, Victoria Island, Lagos", "year": "2026",
+     "title": "Interior Fit-out of a Corporate Office Floor",
+     "brief": "Deliver a complete interior fit-out of the client's 4th floor office within a tight programme.",
+     "scope": "Turnkey fit-out under a fixed lump-sum contract, on an 8-week programme with a 12-month defects liability period.",
+     "why": "Awarded after technical and commercial evaluation, demonstrating our standing with multinational technology clients."},
 ]
 
 

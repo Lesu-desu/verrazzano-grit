@@ -2,16 +2,21 @@ import os
 
 from flask import Flask, render_template
 
-from projects import get_projects, get_walkthrough, get_media, get_home_gallery, get_clients
+from projects import (get_projects, get_media, get_home_gallery, get_clients,
+                      KEY_CONTRACTS, CASE_STUDIES)
 
 app = Flask(__name__)
 
 # Contact details. The contact form's "Email" and "WhatsApp" buttons use these,
 # so there is no mail server and no .env file to set up.
 CONTACT = {
-    "email": "info@verrazzanoandgrit.com.ng",
+    "email": "info@verrazanoandgrit.com",   # as printed in the Nov 2026 company profile
     "phone": "+234 805 553 3646",     # as shown on the page
     "whatsapp": "2348055533646",      # digits only: country code first, no +, no spaces, no leading 0
+    "web": "www.verrazanoandgrit.com",
+    "instagram": "instagram.com/verrazanoandgrit",
+    "abuja": ["Plot 117 Emmanuel Iwuanyanwu Street,", "Off Rueben Okoya Street, Wuye,", "Abuja 900108, FCT, Nigeria"],
+    "lagos": ["No 9 Turnbull Road,", "Ikoyi, Lagos State, Nigeria"],
 }
 
 # Reload templates when they change, and add a version tag to static file links
@@ -52,31 +57,15 @@ def portfolio():
     featured = next((p for p in completed if p.get("featured")), completed[0] if completed else None)
     others = [p for p in completed if p is not featured]
 
-    # Films: the featured walkthrough first, then each project's own video.
-    # A file already used by the walkthrough is not listed twice.
-    films, seen = [], set()
-    wt = get_walkthrough()
-    if wt["ready"]:
-        films.append({"src": wt["file"], "youtube": wt["youtube"], "poster": wt["poster_url"],
-                      "title": wt["label"], "where": ""})
-        if wt["file"]:
-            seen.add(wt["file"])
-    for p in completed:
-        for v in p["videos"]:
-            if v in seen:
-                continue
-            seen.add(v)
-            films.append({"src": v, "youtube": "", "poster": p["images"][0],
-                          "title": p["name"], "where": p["location"]})
-
     return render_template(
         "portfolio.html",
         projects=projects,          # everything, for the gallery script
         featured=featured,
         others=others,
         concepts=concepts,
-        films=films,
         media=get_media(),
+        key_contracts=KEY_CONTRACTS,
+        case_studies=CASE_STUDIES,
     )
 
 

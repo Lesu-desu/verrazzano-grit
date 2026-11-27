@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Selected work by Verrazzano & Grit: offices, residences, retail and technical spaces, fitted out and furnished across Abuja and Lagos." />
+  <meta name="description" content="Selected projects by Verrazano & Grit: key contracts, case studies, offices, institutional buildings, retail, residences and civil works across Nigeria." />
   <meta name="theme-color" content="#f2ede3" />
   <title>Portfolio — Verrazzano &amp; Grit</title>
 
@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v=static_v('css/style.css')) }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/portfolio.css', v=static_v('css/portfolio.css')) }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css', v=static_v('css/profile.css')) }}">
 </head>
 <body class="portfolio-page">
 
@@ -43,7 +44,7 @@
       <h3>{{ p.name }}</h3>
       {% if p.location %}<p class="pf-where">{{ p.location }}</p>{% endif %}
       <p class="pf-desc">{{ p.desc }}</p>
-      {% if p.videos %}
+      {% if p.videos and not p.hide_film_link %}
       <button type="button" class="pf-link" data-film data-src="{{ p.videos[0] }}" data-poster="{{ p.images[0] }}" data-title="{{ p.name }}">Watch the film</button>
       {% endif %}
     </div>
@@ -75,7 +76,7 @@
     <section class="pf-intro" aria-labelledby="pf-title">
       <div class="wrap pf-intro-grid">
         <h1 id="pf-title"><span class="pf-line"><span>Selected work</span></span></h1>
-        <p class="pf-lead">Offices, homes, shops and technical spaces, fitted out and furnished across Abuja and Lagos.</p>
+        <p class="pf-lead">Offices, institutional buildings, retail outlets, private residences and civil works, delivered across Nigeria from our offices in Lagos and Abuja.</p>
       </div>
     </section>
 
@@ -90,7 +91,7 @@
           <p class="pf-desc">{{ featured.desc }}</p>
           <div class="pf-feature-actions">
             <button type="button" class="btn pf-open" data-open="{{ featured.id }}">View all {{ featured.images|length }} photos</button>
-            {% if featured.videos %}
+            {% if featured.videos and not featured.hide_film_link %}
             <button type="button" class="pf-link" data-film data-src="{{ featured.videos[0] }}" data-poster="{{ featured.images[0] }}" data-title="{{ featured.name }}">Watch the film</button>
             {% endif %}
           </div>
@@ -113,8 +114,8 @@
     <section class="pf-films" id="films" aria-labelledby="pf-films-title">
       <div class="wrap">
         <div class="pf-films-head">
-          <h2 id="pf-films-title">Watch the work</h2>
-          <p>Walk through the finished spaces on film.</p>
+          <h2 id="pf-films-title">View some of our projects</h2>
+          <p>Walk through some of our finished spaces on film.</p>
         </div>
         <div class="pf-films-grid">
           {% for f in films %}
@@ -132,13 +133,70 @@
     </section>
     {% endif %}
 
+    <!-- KEY CONTRACTS (company profile; government clients are not named) -->
+    {% if key_contracts %}
+    <section class="pf-contracts section-pad" id="key-contracts" aria-labelledby="pf-contracts-title">
+      <div class="wrap">
+        <div class="vg-head">
+          <div>
+            <p class="eyebrow">Project portfolio</p>
+            <h2 id="pf-contracts-title">Key <em>contracts.</em></h2>
+          </div>
+        </div>
+        <div class="vg-contracts">
+          {% for c in key_contracts %}
+          <article class="vg-contract">
+            <div class="vg-contract-top">{{ c.client }}</div>
+            <div class="vg-contract-body">
+              <p class="vg-contract-meta">{{ c.where }} · {{ c.year }}</p>
+              <h3>{{ c.title }}</h3>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+        <div class="vg-evidence">
+          <h3>Evidence available on request</h3>
+          <p>Letters of award, purchase orders, contracts and completion records for each project can be provided on request.</p>
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if case_studies %}
+    <section class="pf-cases section-pad" id="case-studies" aria-labelledby="pf-cases-title">
+      <div class="wrap">
+        <div class="vg-head">
+          <div>
+            <p class="eyebrow">Case studies</p>
+            <h2 id="pf-cases-title">Selected projects <em>in focus.</em></h2>
+          </div>
+        </div>
+        <div class="vg-cases">
+          {% for c in case_studies %}
+          <article class="vg-case">
+            <div>
+              <p class="vg-case-meta">{{ c.client }}<br>{{ c.where }} · {{ c.year }}</p>
+              <h3>{{ c.title }}</h3>
+            </div>
+            <dl>
+              <div><dt>The brief</dt><dd>{{ c.brief }}</dd></div>
+              <div><dt>Our scope</dt><dd>{{ c.scope }}</dd></div>
+              <div><dt>Why it matters</dt><dd>{{ c.why }}</dd></div>
+            </dl>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
     <!-- CONCEPT VISUALISATIONS (AI-generated) -->
     {% if concepts %}
     <section class="pf-concepts" aria-labelledby="pf-concepts-title">
       <div class="wrap">
         <div class="pf-concepts-head">
           <h2 id="pf-concepts-title">Concept visualisations</h2>
-          <p>Computer-generated images that show the design direction we would take for a space. They are not photographs of completed work.</p>
+          <p>Computer-generated images and product renders that show the design direction we would take for a space or a piece. They are not photographs of completed work.</p>
         </div>
         <div class="pf-grid pf-grid--concepts">
           {% for p in concepts %}{{ tile(p, concept=true) }}{% endfor %}
@@ -174,7 +232,7 @@
       </div>
       <div class="foot-bottom">
         <span>© <span id="year"></span> Verrazzano &amp; Grit. All rights reserved.</span>
-        <span>Construction Management · Interior Design · Furniture Production</span>
+        <span>Building and Civil Works · Renovation · Interior Fit-out · Bespoke Furniture · Facility Maintenance</span>
       </div>
     </div>
   </footer>

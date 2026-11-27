@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Verrazzano &amp; Grit — Construction, Interiors &amp; Furniture</title>
-  <meta name="description" content="Verrazzano & Grit brings Construction Management, Interior Design and Furniture Production together through a considered approach to spaces." />
+  <title>Verrazzano &amp; Grit — Building, Fit-out &amp; Bespoke Furniture</title>
+  <meta name="description" content="Verrazano & Grit Limited: building and civil works, renovation, interior fit-out, bespoke furniture and facility maintenance under one contract, across Nigeria." />
 
   <!-- Opening curtain: plays once per visit, only when landing on the top of the home page -->
   <script>
@@ -27,6 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v=static_v('css/style.css')) }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css', v=static_v('css/profile.css')) }}">
 
   <noscript>
     <style>
@@ -93,7 +94,7 @@
       </div>
 
       <div class="wrap hero-head">
-        <p class="eyebrow">A connected approach to spaces</p>
+        <p class="eyebrow">Design · Build · Furnish · Maintain</p>
       </div>
 
       <div class="hero-center">
@@ -108,7 +109,7 @@
         </h1>
 
         <p class="lead">
-          Construction Management, Interior Design and Furniture Production, connected through one considered approach.
+          Building and Civil Works, Renovation, Interior Fit-out, Bespoke Furniture and Facility Maintenance, delivered with one accountable approach.
         </p>
 
         <div class="hero-actions">
@@ -139,48 +140,50 @@
   <section class="showcase" id="craft" aria-roledescription="carousel" aria-label="What we do">
 
     <!-- SLIDE 1 — FURNITURE PRODUCTION -->
-    <article class="slide slide--furniture is-active" data-slide data-label="Furniture Production" aria-roledescription="slide" aria-label="1 of 3">
+    <article class="slide slide--furniture is-active" data-slide data-label="Bespoke Furniture" aria-roledescription="slide" aria-label="1 of 3">
       <div class="slide-media">
         <img src="{{ url_for('static', filename='media/couch.png') }}" alt="Upholstered furniture piece">
       </div>
 
       <div class="slide-copy">
-        <span class="slide-eyebrow">FURNITURE PRODUCTION</span>
-        <h2>Designed with <span>intention.</span></h2>
+        <span class="slide-eyebrow">BESPOKE FURNITURE DESIGN AND MANUFACTURE</span>
+        <h2>Where we <span>began.</span></h2>
         <p>
-          From material selection to the final finish, each piece is considered for
-          its proportion, function and place within the wider environment.
+          Every piece is designed to the client's space, brand and use, then produced in our
+          workshop with CAD/CAM precision. Manufacturing locally gives our clients shorter lead
+          times, lower cost and the freedom to specify exactly what they need.
         </p>
-        <a href="#portfolio" class="slide-link">Explore furniture production <span>↗</span></a>
+        <a href="/services" class="slide-link">Explore bespoke furniture <span>↗</span></a>
       </div>
     </article>
 
     <!-- SLIDE 2 — INTERIOR DESIGN (full-bleed background) -->
-    <article class="slide slide--interior" data-slide data-label="Interior Design" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true">
+    <article class="slide slide--interior" data-slide data-label="Interior Fit-out" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true">
       <div class="slide-bg">
         <img src="{{ url_for('static', filename='media/office.jpg') }}" alt="Executive office interior" loading="lazy">
       </div>
 
       <div class="slide-copy">
-        <span class="slide-eyebrow">INTERIOR DESIGN</span>
-        <h2>Spaces that <span>speak for you.</span></h2>
+        <span class="slide-eyebrow">INTERIOR CONSTRUCTION AND FIT-OUT</span>
+        <h2>From empty shell to <span>working space.</span></h2>
         <p>
-          Concept, space planning, materials and finishes resolved into one
-          cohesive environment, considered in every detail and true to your brand.
+          We take empty shells and tired spaces through to fully operational workplaces. Every
+          project is delivered against an agreed design, bill of quantities and programme, with a
+          single site team accountable from mobilisation to handover.
         </p>
-        <a href="#portfolio" class="slide-link">Explore our interiors <span>↗</span></a>
+        <a href="/services" class="slide-link">Explore interior fit-out <span>↗</span></a>
       </div>
     </article>
 
     <!-- SLIDE 3 — CONSTRUCTION MANAGEMENT (text left, image right) -->
-    <article class="slide slide--build" data-slide data-label="Construction Management" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true">
+    <article class="slide slide--build" data-slide data-label="Building and Civil Works" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true">
       <div class="slide-copy">
-        <span class="slide-eyebrow">CONSTRUCTION MANAGEMENT</span>
-        <h2>Delivered with <span>precision.</span></h2>
+        <span class="slide-eyebrow">BUILDING, CIVIL AND RENOVATION WORKS</span>
+        <h2>The ground, the structure, <span>the finish.</span></h2>
         <p>
-          We plan, coordinate and supervise every trade on site — keeping budget,
-          programme and quality under one accountable roof, from first fix to
-          final handover.
+          Our civil and structural teams deliver the core of every building: the ground it
+          stands on, the structure that carries it and the drainage and external works that
+          protect it, then renovation, building services and finishes through to handover.
         </p>
         <a href="#contact" class="slide-link">Start your project <span>↗</span></a>
       </div>
@@ -196,16 +199,16 @@
     <div class="showcase-ui">
       <div class="showcase-count">
         <b id="showCount">01</b> / 03
-        <span id="showLabel">Furniture Production</span>
+        <span id="showLabel">Bespoke Furniture</span>
       </div>
 
       <div class="showcase-nav">
         <button type="button" class="show-arrow" data-dir="-1" aria-label="Previous slide">←</button>
 
         <div class="show-dots">
-          <button type="button" class="show-dot is-active" aria-label="Go to slide 1: Furniture Production" aria-current="true"></button>
-          <button type="button" class="show-dot" aria-label="Go to slide 2: Interior Design"></button>
-          <button type="button" class="show-dot" aria-label="Go to slide 3: Construction Management"></button>
+          <button type="button" class="show-dot is-active" aria-label="Go to slide 1: Bespoke Furniture" aria-current="true"></button>
+          <button type="button" class="show-dot" aria-label="Go to slide 2: Interior Fit-out"></button>
+          <button type="button" class="show-dot" aria-label="Go to slide 3: Building and Civil Works"></button>
         </div>
 
         <button type="button" class="show-arrow" data-dir="1" aria-label="Next slide">→</button>
@@ -222,13 +225,11 @@
         <h2 id="about-title">We bring spaces<br><em>to life.</em></h2>
 
         <p class="about-intro">
-          Verrazzano &amp; Grit brings Construction Management, Interior Design and
-          Furniture Production together to create thoughtful, functional spaces.
+          Verrazano &amp; Grit Limited is a Nigerian construction, fit-out and bespoke furniture company delivering complete facilities from concept to handover. We work across offices, institutional buildings, classrooms, training centres, retail, hospitality and private residences.
         </p>
 
         <p class="about-detail">
-          From shaping the initial vision to managing the details of delivery,
-          we connect design, craftsmanship and execution at every stage.
+          Our teams bring building and civil works, renovation, interior fit-out, furniture manufacture and facility maintenance together. Clients work with one partner, one programme and one point of responsibility.
         </p>
 
         <a href="/about" class="about-link">
@@ -247,16 +248,26 @@
     </div>
   </section>
 
+  <!-- AT A GLANCE (from the company profile) -->
+  <section class="vg-stats" aria-label="Verrazano &amp; Grit at a glance">
+    <div class="wrap vg-stats-grid">
+      <div class="vg-stat"><b>Nationwide</b><span>Offices in Lagos and Abuja, projects delivered across states in Nigeria</span></div>
+      <div class="vg-stat"><b>One Contract</b><span>Build, renovate, fit out, furnish and maintain</span></div>
+      <div class="vg-stat"><b>CAD / CAM</b><span>In-house design and furniture manufacturing workshop</span></div>
+      <div class="vg-stat"><b>12 Months</b><span>Defects liability support after handover</span></div>
+    </div>
+  </section>
+
   <!-- SERVICES: INDEX LIST + LIVE IMAGE -->
   <section class="services section-pad" id="services" aria-labelledby="services-title">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
           <p class="eyebrow">Services</p>
-          <h2 id="services-title">End-to-end,<br><em>under one roof.</em></h2>
+          <h2 id="services-title">Design, build, furnish,<br><em>maintain.</em></h2>
         </div>
         <p>
-          Construction Management, Interior Design and Furniture Production working together to connect the brief, the design and the finished space.
+          Building and civil works, renovation, interior fit-out, bespoke furniture and facility maintenance: one accountable contractor, one programme and one point of responsibility.
         </p>
       </div>
 
@@ -265,39 +276,39 @@
         <li class="svc-item is-active" data-svc-item>
           <button type="button" class="svc-head" aria-expanded="true" aria-controls="svc-1">
             <span class="svc-num">01</span>
-            <span class="svc-name">Construction Management</span>
+            <span class="svc-name">Building, Civil and Renovation Works</span>
             <span class="svc-plus" aria-hidden="true"></span>
           </button>
           <div class="svc-body" id="svc-1">
             <div>
-              <p>Planning, coordination and project oversight that bring people, programme, budget and quality into focus throughout delivery.</p>
-              <a class="svc-link" href="#contact">Ask about construction management <span aria-hidden="true">↗</span></a>
+              <p>Civil and structural works, piling, renovation and rehabilitation of classrooms, institutional and public buildings, architectural, mechanical and electrical works, with in-house quantity surveying and BOQ preparation.</p>
+              <a class="svc-link" href="#contact">Ask about building and civil works <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </li>
         <li class="svc-item" data-svc-item>
           <button type="button" class="svc-head" aria-expanded="false" aria-controls="svc-2">
             <span class="svc-num">02</span>
-            <span class="svc-name">Interior Design</span>
+            <span class="svc-name">Interior Construction and Fit-out</span>
             <span class="svc-plus" aria-hidden="true"></span>
           </button>
           <div class="svc-body" id="svc-2">
             <div>
-              <p>Developing layouts, materials, lighting and finishes into cohesive, functional spaces shaped around the brief.</p>
-              <a class="svc-link" href="#contact">Ask about interior design <span aria-hidden="true">↗</span></a>
+              <p>Turnkey office fit-out, partitioning and glazing, doors and aluminium works, ceilings, wall and floor finishes, electrical works, kitchenettes and branding, delivered by a single site team.</p>
+              <a class="svc-link" href="#contact">Ask about interior fit-out <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </li>
         <li class="svc-item" data-svc-item>
           <button type="button" class="svc-head" aria-expanded="false" aria-controls="svc-3">
             <span class="svc-num">03</span>
-            <span class="svc-name">Furniture Production</span>
+            <span class="svc-name">Bespoke Furniture Design and Manufacture</span>
             <span class="svc-plus" aria-hidden="true"></span>
           </button>
           <div class="svc-body" id="svc-3">
             <div>
-              <p>Producing furniture and considered pieces with attention to proportion, material, function and finish.</p>
-              <a class="svc-link" href="#contact">Ask about furniture production <span aria-hidden="true">↗</span></a>
+              <p>Office, school, auditorium, laboratory, hotel and home furniture, designed in CAD, produced on CAM machinery in our own workshop, then delivered and installed by our own crews.</p>
+              <a class="svc-link" href="#contact">Ask about bespoke furniture <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </li>
@@ -319,7 +330,7 @@
         <p class="eyebrow">SELECTED WORK · VERRAZZANO &amp; GRIT</p>
         <h2>Spaces that<br><em>speak for themselves.</em></h2>
       </div>
-      <p class="vg-portfolio-lead">A showcase of thoughtful design, considered craftsmanship and spaces brought to life through our work.</p>
+      <p class="vg-portfolio-lead">Offices, institutional buildings, classrooms, retail outlets, hospitality spaces and private residences, built, fitted out and furnished across Nigeria.</p>
     </div>
 
     <div class="vg-scroll-gallery" data-vg-gallery style="--vg-slides: {{ home_gallery|length }};">
@@ -367,8 +378,8 @@
   <section class="contact section-pad" id="contact">
     <div class="wrap contact-grid">
       <div class="reveal">
-        <p class="eyebrow">Contact</p>
-        <h2>Let's shape your<br>next space.</h2>
+        <p class="eyebrow">Let's build together</p>
+        <h2>Your next space,<br>designed, built and<br>furnished by one team.</h2>
         <p class="blurb">
           Tell us about the space, the team and the timeline. We'll come back with a considered
           response — no templates, no copy-and-paste proposals.
@@ -384,8 +395,16 @@
             <dd><a href="tel:+{{ contact.whatsapp }}">{{ contact.phone }}</a></dd>
           </div>
           <div>
-            <dt>Studio</dt>
-            <dd>Verrazzano &amp; Grit, Abuja,  Nigeria</dd>
+            <dt>Website</dt>
+            <dd>{{ contact.web }}<br>{{ contact.instagram }}</dd>
+          </div>
+          <div>
+            <dt>Abuja office</dt>
+            <dd><address>{{ contact.abuja|join('<br>'|safe) }}</address></dd>
+          </div>
+          <div>
+            <dt>Lagos office</dt>
+            <dd><address>{{ contact.lagos|join('<br>'|safe) }}</address></dd>
           </div>
         </dl>
       </div>
@@ -422,9 +441,10 @@
           <fieldset class="field field--choice">
             <legend>What can we help with?</legend>
             <div class="choice-row">
-              <label class="choice"><input type="radio" name="service" value="Construction Management" required><span>Construction Management</span></label>
-              <label class="choice"><input type="radio" name="service" value="Interior Design"><span>Interior Design</span></label>
-              <label class="choice"><input type="radio" name="service" value="Furniture Production"><span>Furniture Production</span></label>
+              <label class="choice"><input type="radio" name="service" value="Building, Civil and Renovation Works" required><span>Building, Civil and Renovation Works</span></label>
+              <label class="choice"><input type="radio" name="service" value="Interior Construction and Fit-out"><span>Interior Fit-out</span></label>
+              <label class="choice"><input type="radio" name="service" value="Bespoke Furniture"><span>Bespoke Furniture</span></label>
+              <label class="choice"><input type="radio" name="service" value="Facility and Real Estate Maintenance"><span>Facility Maintenance</span></label>
               <label class="choice"><input type="radio" name="service" value="Not sure yet"><span>Not sure yet</span></label>
             </div>
           </fieldset>
@@ -469,7 +489,7 @@
       </div>
       <div class="foot-bottom">
         <span>© <span id="year"></span> Verrazzano &amp; Grit. All rights reserved.</span>
-        <span>Construction Management · Interior Design · Furniture Production</span>
+        <span>Building and Civil Works · Renovation · Interior Fit-out · Bespoke Furniture · Facility Maintenance</span>
       </div>
     </div>
   </footer>

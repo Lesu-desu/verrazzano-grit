@@ -247,64 +247,8 @@
     if (Math.abs(dx) > 50 && photos.length > 1) step(dx > 0 ? 1 : -1);
   });
 
-  /* =========================================================
-     FILMS
-     ========================================================= */
-  const vbox = document.getElementById("pfVideoBox");
-  const vstage = document.getElementById("pfVideoStage");
-  const vclose = document.getElementById("pfVideoClose");
-  let vLastFocus = null;
-
-  function openFilm(btn) {
-    const d = btn.dataset;
-    vstage.innerHTML = "";
-
-    if (d.youtube) {
-      const f = document.createElement("iframe");
-      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(d.youtube) + "?autoplay=1&rel=0&modestbranding=1";
-      f.title = d.title || "Film";
-      f.allow = "autoplay; fullscreen; picture-in-picture";
-      f.allowFullscreen = true;
-      vstage.appendChild(f);
-    } else if (d.src) {
-      const v = document.createElement("video");
-      v.src = d.src;                    // already a full URL from projects.py
-      if (d.poster) v.poster = d.poster;
-      v.controls = true;
-      v.autoplay = true;
-      v.playsInline = true;
-      vstage.appendChild(v);
-    } else {
-      return;
-    }
-
-    vLastFocus = btn;
-    vbox.setAttribute("aria-label", d.title || "Film");
-    vbox.hidden = false;
-    document.body.classList.add("pf-locked");
-    vclose.focus();
-  }
-
-  function closeFilm() {
-    vbox.hidden = true;
-    vstage.innerHTML = "";              // removing the element also stops playback
-    document.body.classList.remove("pf-locked");
-    if (vLastFocus && vLastFocus.focus) vLastFocus.focus();
-  }
-
-  document.querySelectorAll("[data-film]").forEach(btn => {
-    btn.addEventListener("click", () => openFilm(btn));
-  });
-  vclose.addEventListener("click", closeFilm);
-  vbox.addEventListener("click", e => { if (e.target === vbox) closeFilm(); });
-
   /* ---------- KEYBOARD ---------- */
   document.addEventListener("keydown", e => {
-    if (!vbox.hidden) {
-      if (e.key === "Escape") closeFilm();
-      else trapTab(e, vbox);
-      return;
-    }
     if (lb.hidden) return;
     if (e.key === "Escape") closeGallery();
     else if (e.key === "ArrowLeft" && photos.length > 1) step(-1);
